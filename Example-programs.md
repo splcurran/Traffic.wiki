@@ -1,4 +1,4 @@
-Prime tester
+###Prime tester
 ```
   ###
 1 @ #
