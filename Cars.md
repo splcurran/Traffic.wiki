@@ -1,5 +1,3 @@
-# Cars
-
 Cars are defined by street exits. Any digit character adjacent to a street exit is a car with an initial direction away from the exit, and initial value equal to the digit.
 
 The following code makes a car with value 3 moving right:
