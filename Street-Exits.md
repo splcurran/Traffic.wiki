@@ -1,5 +1,3 @@
-# Street Exits
-
 An area with streets is hardly ever closed off. There are streets which lead out of the area. These are where street exits come in.
 
 A street exit is put at the end of a street, like so
