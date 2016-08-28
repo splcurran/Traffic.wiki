@@ -18,4 +18,4 @@ The movement of cars is what makes a Traffic program tick. Naturally, if the mov
 
 A Traffic program will abruptly end under the following two conditions:
  1. No cars are present in the program.
- 2. A step occurs in which no car moves. If every car is stuck in a position where it can't move, the program will never end under normal conditions. Thus, the interpreter will stop execution in that event.
+ 2. A step occurs in which no car moves. If every car is stuck in a position where it can't move, the program will never end through normal conditions. Thus, the interpreter will stop execution in that event.
