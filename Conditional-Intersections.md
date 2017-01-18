@@ -22,4 +22,4 @@ This is a conditional intersection that checks if the car's value equals 2 (assu
 
 ## How it works
 
-When the car is in the centre of the intersection, it performs the operation on the other value. The result of the operation is only used to determine which path to take, it does not change its own value. If the result of the operation is nonzero, it takes the path toward the `?`. If it is zero, it takes the path toward the `!`.
+When the car is in the centre of the intersection, it performs the operation with its own value and the other value. The result of the operation is only used to determine which path to take, it does not change the car's own value. If another car is present on the intersection, that car's value will be used for the calculation, instead of the literal. If the result of the operation is nonzero, it takes the path toward the `?`. If it is zero, it takes the path toward the `!`.
