@@ -34,6 +34,6 @@ There are no decimals in Traffic, so the results of all operations are rounded d
 
 ## Performing Operations
 
-When a car reaches the end of a number literal or hits another car, it will perform its operation (if it has seen an operator). It will always calculate this as <itself> <operation> <other value>. The car will then take on the value of this operation as its new value.
+When a car reaches the end of a number literal or hits another car, it will perform its operation (if it has seen an operator). It will always calculate this as `<itself> <operation> <other value>`. The car will then take on the value of this operation as its new value.
 
 A car will always use another car's value over a number literal, and will execute the operation immediately (without finding the rest of the literal) if it is at a conditional intersetcion. (see [Conditional Intersections](https://github.com/splcurran/Traffic/wiki/Conditional-Intersections))
